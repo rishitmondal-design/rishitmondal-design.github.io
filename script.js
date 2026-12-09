@@ -1,17 +1,57 @@
-const menuToggle = document.getElementById("menu-toggle");
-const navMenu = document.getElementById("nav-menu");
+(() => {
+  const menuButton = document.querySelector(".menu-toggle");
+  const nav = document.querySelector(".nav");
 
-menuToggle.addEventListener("click", () => {
-  navMenu.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", navMenu.classList.contains("open"));
-});
+  if (menuButton && nav) {
+    menuButton.addEventListener("click", () => {
+      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isOpen));
+      menuButton.setAttribute("aria-label", isOpen ? "Open navigation" : "Close navigation");
+      nav.classList.toggle("open", !isOpen);
+    });
 
-document.querySelectorAll("#nav-menu a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navMenu.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-  });
-});
+    nav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation");
+      });
+    });
+  }
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
+
+  const revealItems = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver((entries, currentObserver) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          currentObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+    revealItems.forEach((item) => observer.observe(item));
+  } else {
+    revealItems.forEach((item) => item.classList.add("visible"));
+  }
+
+  const copyButton = document.querySelector("[data-copy-email]");
+  const toast = document.querySelector(".toast");
+  if (copyButton) {
+    copyButton.addEventListener("click", async () => {
+      const email = "rishitmondal11@gmail.com";
+      try {
+        await navigator.clipboard.writeText(email);
+        if (toast) {
+          toast.textContent = "Email address copied";
+          toast.classList.add("show");
+          window.setTimeout(() => toast.classList.remove("show"), 2200);
+        }
+      } catch {
+        window.location.href = `mailto:${email}`;
+      }
+    });
+  }
+})();
