@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "studysprint",
+      "repoName": "StudySprint",
+      "title": "StudySprint",
+      "category": "Education Technology / Productivity",
+      "status": "Under development",
+      "featured": true,
+      "description": "An evolving academic productivity and study-tracking platform designed to organise study sessions, monitor preparation habits, and explore structured JEE-focused workflows.",
+      "overview": "StudySprint is my primary independent software project—an ongoing experiment in turning daily study routines into a clear, distraction-free digital workspace built with React, TypeScript, and Vite.",
+      "problem": "Preparing for demanding academic milestones like JEE 2027 requires consistent daily tracking across Physics, Chemistry, and Mathematics without cluttered tools getting in the way of actual study time.",
+      "designApproach": "Focused on calm dark-surface legibility, clear session structure, and iterative redesign so every module earns its place before new capabilities are added.",
+      "features": [
+        "Structured study session tracking and dashboard interface",
+        "Productivity-first layout built on React, TypeScript, and Vite",
+        "Actively evolving architecture under ongoing development and redesign"
+      ],
+      "technologies": ["React", "TypeScript", "Vite"],
+      "githubUrl": "https://github.com/rishitmondal-design/StudySprint",
+      "liveDemoUrl": "",
+      "coverImage": ""
+    }
+  ]
+}

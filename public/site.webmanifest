@@ -1,0 +1,17 @@
+{
+  "name": "Rishit Mondal — Personal Portfolio",
+  "short_name": "Rishit",
+  "description": "Personal portfolio of Rishit Mondal — Class 12 student, JEE 2027 aspirant, AI enthusiast and digital creator.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050912",
+  "theme_color": "#050912",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

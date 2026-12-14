@@ -1,0 +1,39 @@
+{
+  "fullName": "Rishit Mondal",
+  "brandMark": "RISHIT.",
+  "roleLine": "Class 12 Student · JEE 2027 Aspirant · AI Enthusiast · Digital Creator",
+  "heroLabel": "Independently exploring technology",
+  "heroHeadlineLine1": "Curiosity",
+  "heroHeadlineLine2": "into creation.",
+  "heroIntro": "Exploring artificial intelligence, experimenting with modern web technologies, and turning ideas into functional digital experiences.",
+  "aboutTitle": "Beyond the pixels.",
+  "bioParagraphs": [
+    "I'm Rishit Mondal, a Class 12 student preparing for JEE 2027, with a deep curiosity for artificial intelligence, technology, and digital product creation.",
+    "Alongside my academic preparation, I spend time exploring AI-assisted development workflows, experimenting with thoughtful interfaces, and transforming rough concepts into working software.",
+    "My journey is rooted in learning by building—testing ideas in the open, refining what works, and steadily creating tools that feel useful and deliberate."
+  ],
+  "philosophy": "I believe the best way to understand technology is to experiment with it, question it, and build with it.",
+  "photo": "",
+  "photoAlt": "Rishit Mondal — Personal portrait",
+  "metadataFacts": [
+    { "label": "Currently", "value": "Class 12 Student" },
+    { "label": "Academic Focus", "value": "JEE 2027 Preparation" },
+    { "label": "Exploring", "value": "Artificial Intelligence" },
+    { "label": "Creating", "value": "Digital Projects" }
+  ],
+  "githubUsername": "rishitmondal-design",
+  "social": {
+    "github": "https://github.com/rishitmondal-design",
+    "linkedin": "https://www.linkedin.com/in/rishit-mondal-b349a73a9/",
+    "publicEmail": ""
+  },
+  "contactHeading": "Something on your mind?",
+  "contactDescription": "I'm always glad to connect with fellow learners, builders, and curious minds exploring technology, AI, and thoughtful digital projects.",
+  "finaleStatement": "Learning, experimenting, and building — one idea at a time.",
+  "footerTagline": "Designed with curiosity. Built with purpose.",
+  "seo": {
+    "title": "Rishit Mondal | Personal Portfolio — AI Enthusiast & Digital Creator",
+    "description": "Explore the personal portfolio of Rishit Mondal — a Class 12 student preparing for JEE 2027, interested in artificial intelligence, technology and digital creation.",
+    "canonicalUrl": "https://rishitmondal-design.github.io/"
+  }
+}

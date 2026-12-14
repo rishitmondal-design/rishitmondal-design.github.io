@@ -1,0 +1,34 @@
+{
+  "sectionTitle": "Still becoming.",
+  "subtitle": "An ongoing record of learning, experimentation, and personal projects—without invented milestones.",
+  "milestones": [
+    {
+      "id": "class-12-jee",
+      "phase": "Present Chapter",
+      "title": "Class 12 Studies & JEE 2027 Preparation",
+      "tag": "Academic Foundation",
+      "description": "Building discipline in Physics, Chemistry, and Mathematics while preparing for JEE 2027—learning how structured problem-solving carries over into software."
+    },
+    {
+      "id": "ai-exploration",
+      "phase": "Active Curiosity",
+      "title": "Exploring Artificial Intelligence & AI-Assisted Creation",
+      "tag": "Technology Exploration",
+      "description": "Experimenting with AI-assisted development tools to bridge the gap between conceptual ideas and functional web interfaces."
+    },
+    {
+      "id": "studysprint-build",
+      "phase": "Ongoing Build",
+      "title": "Developing StudySprint",
+      "tag": "Independent Project",
+      "description": "Designing and iterating on an academic productivity and study-tracking workspace using React, TypeScript, and Vite—refining the product step by step."
+    },
+    {
+      "id": "open-learning",
+      "phase": "Forward",
+      "title": "Learning in Public Through Personal Projects",
+      "tag": "Open Repositories",
+      "description": "Publishing experiments on GitHub, testing new tools, and steadily expanding a body of real, working digital creations."
+    }
+  ]
+}

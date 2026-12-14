@@ -1,0 +1,337 @@
+{
+  "sectionTitle": "Things that keep me curious.",
+  "pillars": [
+    {
+      "id": "ai",
+      "index": "01",
+      "title": "Artificial Intelligence & AI Tools",
+      "shortTitle": "AI & Tools",
+      "focusArea": "AI Models & Workflows",
+      "summary": "Exploring how modern AI models, assistants, and AI-assisted development workflows accelerate learning, prototyping, and building practical everyday software.",
+      "items": [
+        {
+          "name": "ChatGPT",
+          "group": "AI Assistants",
+          "stage": "Using",
+          "description": "Conversational ideation, concept breakdowns, and debugging exploration.",
+          "icon": "message"
+        },
+        {
+          "name": "Google Gemini",
+          "group": "AI Assistants",
+          "stage": "Using",
+          "description": "Multimodal reasoning, technical research, and academic study support.",
+          "icon": "sparkles"
+        },
+        {
+          "name": "Claude",
+          "group": "AI Assistants",
+          "stage": "Exploring",
+          "description": "Structured writing, code reasoning, and architectural walkthroughs.",
+          "icon": "brain"
+        },
+        {
+          "name": "Google AI Studio",
+          "group": "AI Platforms",
+          "stage": "Building with",
+          "description": "Prototyping ideas, testing Gemini prompts, and experimenting with AI workflows.",
+          "icon": "cpu"
+        },
+        {
+          "name": "Lovable",
+          "group": "AI Builders",
+          "stage": "Exploring",
+          "description": "Rapid UI prototyping and exploring AI-assisted application workflows.",
+          "icon": "wand"
+        },
+        {
+          "name": "Emergent",
+          "group": "AI Builders",
+          "stage": "Exploring",
+          "description": "Experimenting with agentic workflows and end-to-end idea generation.",
+          "icon": "zap"
+        },
+        {
+          "name": "OpenAI",
+          "group": "AI Platforms",
+          "stage": "Exploring",
+          "description": "Following model releases, API capabilities, and practical AI tooling.",
+          "icon": "globe"
+        },
+        {
+          "name": "AI-assisted development",
+          "group": "Workflows",
+          "stage": "Building with",
+          "description": "Pairing AI coding tools with hands-on understanding to ship projects faster.",
+          "icon": "code"
+        },
+        {
+          "name": "Prompt Engineering",
+          "group": "Workflows",
+          "stage": "Learning",
+          "description": "Structuring clear context, constraints, and iterative refinement for reliable outputs.",
+          "icon": "terminal"
+        }
+      ]
+    },
+    {
+      "id": "creation",
+      "index": "02",
+      "title": "Digital Creation & Productivity",
+      "shortTitle": "Digital Creation",
+      "focusArea": "Design, Workflow & Publishing",
+      "summary": "Turning ideas into clean digital products, visual layouts, and organized personal workflows—from early sketches to live web deployments.",
+      "items": [
+        {
+          "name": "Notion",
+          "group": "Productivity",
+          "stage": "Using",
+          "description": "Organizing study plans, project notes, and structured personal systems.",
+          "icon": "book"
+        },
+        {
+          "name": "Figma",
+          "group": "Design",
+          "stage": "Exploring",
+          "description": "Studying interface layouts, typography systems, and responsive wireframes.",
+          "icon": "figma"
+        },
+        {
+          "name": "Canva",
+          "group": "Design",
+          "stage": "Using",
+          "description": "Crafting clean visual assets, social cards, and presentation graphics.",
+          "icon": "palette"
+        },
+        {
+          "name": "Framer",
+          "group": "Design",
+          "stage": "Exploring",
+          "description": "Exploring interactive layout design, motion pacing, and web storytelling.",
+          "icon": "layers"
+        },
+        {
+          "name": "Vercel",
+          "group": "Publishing",
+          "stage": "Building with",
+          "description": "Deploying web applications with fast previews and production hosting.",
+          "icon": "rocket"
+        },
+        {
+          "name": "GitHub",
+          "group": "Publishing",
+          "stage": "Building with",
+          "description": "Hosting source repositories, tracking changes, and sharing projects publicly.",
+          "icon": "git"
+        },
+        {
+          "name": "Netlify",
+          "group": "Publishing",
+          "stage": "Exploring",
+          "description": "Static site publishing, build previews, and lightweight hosting workflows.",
+          "icon": "cloud"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "index": "03",
+      "title": "Technology & Development",
+      "shortTitle": "Technology",
+      "focusArea": "Web Stack & Engineering",
+      "summary": "Learning how modern frontend frameworks, languages, 3D graphics, and developer workflows fit together to build fast, responsive web applications.",
+      "items": [
+        {
+          "name": "React",
+          "group": "Frontend",
+          "stage": "Building with",
+          "description": "Component architecture, hooks, and interactive single-page interfaces.",
+          "icon": "atom"
+        },
+        {
+          "name": "Vite",
+          "group": "Frontend",
+          "stage": "Building with",
+          "description": "Fast local development server and optimized production bundling.",
+          "icon": "zap"
+        },
+        {
+          "name": "JavaScript",
+          "group": "Languages",
+          "stage": "Building with",
+          "description": "Core browser scripting, DOM logic, and live API integrations.",
+          "icon": "code"
+        },
+        {
+          "name": "TypeScript",
+          "group": "Languages",
+          "stage": "Building with",
+          "description": "Typed component props, validated schemas, and maintainable logic.",
+          "icon": "code"
+        },
+        {
+          "name": "Python",
+          "group": "Languages",
+          "stage": "Learning",
+          "description": "Scripting, problem-solving exercises, and academic data experiments.",
+          "icon": "terminal"
+        },
+        {
+          "name": "HTML5",
+          "group": "Frontend",
+          "stage": "Comfortable using",
+          "description": "Semantic page structure, accessible landmarks, and technical SEO.",
+          "icon": "layout"
+        },
+        {
+          "name": "CSS3",
+          "group": "Frontend",
+          "stage": "Comfortable using",
+          "description": "Responsive grid layouts, custom properties, and atmospheric visual polish.",
+          "icon": "palette"
+        },
+        {
+          "name": "Tailwind CSS",
+          "group": "Frontend",
+          "stage": "Building with",
+          "description": "Utility-first styling for consistent spacing, contrast, and responsive UI.",
+          "icon": "wind"
+        },
+        {
+          "name": "Node.js",
+          "group": "Backend & Tools",
+          "stage": "Learning",
+          "description": "JavaScript runtime tooling, build pipelines, and backend fundamentals.",
+          "icon": "server"
+        },
+        {
+          "name": "Three.js",
+          "group": "3D & Motion",
+          "stage": "Exploring",
+          "description": "Interactive 3D geometry, studio lighting, and WebGL scenes on the web.",
+          "icon": "box"
+        },
+        {
+          "name": "GSAP",
+          "group": "3D & Motion",
+          "stage": "Exploring",
+          "description": "Smooth timeline motion and choreographed interactive transitions.",
+          "icon": "sparkles"
+        },
+        {
+          "name": "Firebase",
+          "group": "Backend & Tools",
+          "stage": "Exploring",
+          "description": "Exploring authentication, cloud databases, and hosted app features.",
+          "icon": "database"
+        },
+        {
+          "name": "Git",
+          "group": "Workflow",
+          "stage": "Building with",
+          "description": "Version control, commits, branching, and structured iteration.",
+          "icon": "git"
+        },
+        {
+          "name": "GitHub",
+          "group": "Workflow",
+          "stage": "Building with",
+          "description": "Repository management, documentation, and live portfolio discovery.",
+          "icon": "globe"
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "index": "04",
+      "title": "Learning & Exploration",
+      "shortTitle": "Learning",
+      "focusArea": "Academics & Independent Growth",
+      "summary": "Balancing rigorous Class 12 and JEE 2027 preparation with independent technical exploration—treating every project as an active study in problem solving.",
+      "items": [
+        {
+          "name": "Artificial Intelligence",
+          "group": "Core Focus",
+          "stage": "Exploring",
+          "description": "Understanding modern AI capabilities, real-world use cases, and ethical design.",
+          "icon": "brain"
+        },
+        {
+          "name": "Machine Learning fundamentals",
+          "group": "Core Focus",
+          "stage": "Learning",
+          "description": "Building intuition for data, models, evaluation, and foundational concepts.",
+          "icon": "cpu"
+        },
+        {
+          "name": "UI/UX Design",
+          "group": "Design & Craft",
+          "stage": "Learning",
+          "description": "Studying visual hierarchy, typography, clarity, and responsive usability.",
+          "icon": "palette"
+        },
+        {
+          "name": "Web Development",
+          "group": "Engineering",
+          "stage": "Building with",
+          "description": "Taking real web applications from initial idea to deployed product.",
+          "icon": "code"
+        },
+        {
+          "name": "Creative Problem Solving",
+          "group": "Mindset",
+          "stage": "Practicing",
+          "description": "Breaking unfamiliar challenges into structured, testable experiments.",
+          "icon": "compass"
+        },
+        {
+          "name": "Mathematics",
+          "group": "Academics",
+          "stage": "Studying",
+          "description": "Strengthening analytical thinking, calculus, algebra, and logical rigor.",
+          "icon": "sigma"
+        },
+        {
+          "name": "Independent Projects",
+          "group": "Mindset",
+          "stage": "Building with",
+          "description": "Learning by building self-directed tools like StudySprint from scratch.",
+          "icon": "rocket"
+        },
+        {
+          "name": "JEE Preparation",
+          "group": "Academics",
+          "stage": "Studying",
+          "description": "Focused Class 12 preparation in Physics, Chemistry, and Mathematics for JEE 2027.",
+          "icon": "graduation"
+        }
+      ]
+    }
+  ],
+  "toolsTitle": "Currently exploring.",
+  "toolsIntro": "An honest snapshot of the languages, frameworks, and tools I actively learn and build with today.",
+  "toolGroups": [
+    {
+      "group": "Frontend & Web",
+      "items": [
+        { "name": "React", "level": "Building with", "note": "Component architecture and interactive interfaces" },
+        { "name": "TypeScript", "level": "Building with", "note": "Typed application logic and data structures" },
+        { "name": "JavaScript", "level": "Building with", "note": "Core browser scripting and API integration" },
+        { "name": "HTML5 & CSS3", "level": "Comfortable using", "note": "Semantic markup, responsive layouts, visual styling" },
+        { "name": "Tailwind CSS", "level": "Building with", "note": "Utility-first styling and dark-mode visual systems" },
+        { "name": "Vite", "level": "Building with", "note": "Fast frontend bundling and local development" }
+      ]
+    },
+    {
+      "group": "Workflow, 3D & AI Exploration",
+      "items": [
+        { "name": "Git & GitHub", "level": "Building with", "note": "Version control, public repositories, and publishing" },
+        { "name": "Google AI Studio & Gemini", "level": "Exploring", "note": "Prototyping AI-assisted workflows and prompt design" },
+        { "name": "Three.js & GSAP", "level": "Exploring", "note": "Interactive 3D browser scenes and motion" },
+        { "name": "Python & Node.js", "level": "Learning", "note": "Scripting, tooling, and academic analytics experiments" },
+        { "name": "Figma & Notion", "level": "Exploring", "note": "Interface layout studies and structured planning" },
+        { "name": "Vercel & Netlify", "level": "Building with", "note": "Fast previews and static web deployments" }
+      ]
+    }
+  ]
+}
