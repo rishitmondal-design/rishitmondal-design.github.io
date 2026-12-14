@@ -1,3 +1,4 @@
+
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { CmsProjectEntry } from '../lib/contentValidation';
 import {
@@ -11,6 +12,13 @@ import {
 } from '../lib/github';
 
 const AUTO_REFRESH_INTERVAL_MS = 10 * 60 * 1000;
+
+// Add repository names here to hide them from your portfolio.
+// Use the exact GitHub repository name, not its URL.
+const HIDDEN_REPOSITORIES = [
+  'repository-name-to-hide',
+  // 'another-repository',
+];
 
 export interface UseGitHubProjectsResult {
   projects: PortfolioProject[];
@@ -104,10 +112,17 @@ export function useGitHubProjects(
     };
   }, [syncRepositories]);
 
-  const projects = useMemo(
-    () => buildPortfolioProjects(repos, cmsProjects, username),
-    [repos, cmsProjects, username],
-  );
+  const projects = useMemo(() => {
+    const allProjects = buildPortfolioProjects(repos, cmsProjects, username);
+
+    return allProjects.filter((project) => {
+      if (project.source === 'curated') return true;
+
+      return !HIDDEN_REPOSITORIES.some(
+        (name) => name.toLowerCase() === project.name.toLowerCase(),
+      );
+    });
+  }, [repos, cmsProjects, username]);
 
   const featuredProjects = useMemo(
     () => projects.filter((project) => project.featured),
