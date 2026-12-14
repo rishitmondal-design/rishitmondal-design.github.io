@@ -16,10 +16,8 @@ const AUTO_REFRESH_INTERVAL_MS = 10 * 60 * 1000;
 // Add repository names here to hide them from your portfolio.
 // Use the exact GitHub repository name, not its URL.
 const HIDDEN_REPOSITORIES = [
-  'repository-name-to-hide',
-  // 'another-repository',
+  'rishitmondal-portfolio',
 ];
-
 export interface UseGitHubProjectsResult {
   projects: PortfolioProject[];
   featuredProjects: PortfolioProject[];
